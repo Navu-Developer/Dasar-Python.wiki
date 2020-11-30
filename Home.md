@@ -23,9 +23,11 @@ Untuk penulisan Python merupakan bahasa interpreted dimana bahasa pemrograman di
 **Cara instalasi Python**
 
 _Linux:_
+
 Pada linux biasanya hampir setiap distro menyediakan python2 dan python3, sebelum menginstall sebaiknya diperiksa dahulu apakah python sudah terinstall atau belum dengan membuka terminal dan ketikan:
 
 python2 --version
+
 python3 --version
 
 _Windows:_
