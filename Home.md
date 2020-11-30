@@ -1,4 +1,4 @@
-![](/Downloads/Python1.jpg)
+https://github.com/n0tavaliduser/python/blob/main/python1.png
 
 **Apa itu bahasa pemrograman Python?**
 
