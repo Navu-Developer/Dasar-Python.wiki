@@ -1,0 +1,31 @@
+![](/Downloads/Python1.jpg)
+
+**Apa itu bahasa pemrograman Python?**
+
+Bahasa pemrograman Python adalah bahasa yang dikembangkan oleh Guido Van Rossum pada tahun 1985 dan berbasis bahasa C, biasanya bahasa ini digunakan untuk membuat program GUI, program Mobile, Web Framework, IoT dan Program Hacking
+
+**Kenapa harus python?**
+
+Bahasa pemrograman Python sangat mudah dipahami bahkan bagi pemula yang belum pernah ngoding, bahasa ini juga sangat sederhana dibandingkan bahasa pemrograman lainnya seperti C++ dan Java, sehingga membuat programmer bisa membuat sebuah program lebih cepat dan efektif
+
+Python juga sudah digunakan oleh banyak perusahaan besar, contohnya:
+1. Instagram 
+2. Youtube
+3. Spotify 
+4. Mozilla Firefox
+
+**Sifat bahasa Python**
+
+Bahasa python mempunyai sifat case sensitive dimana huruf kecil dan besar akan berbeda fungsinya, contohnya adalah disaat melakukan cetak output maka harus benar persis menggunakan "print" _ex: print("cetak")_, tidak akan bisa jika menjadi "Print" atau yang lainnya.
+
+Untuk penulisan Python merupakan bahasa interpreted dimana bahasa pemrograman dieksekusi baris perbaris berdasarkan logika pemrogramannya, tidak seperti C, C#, C++ yang merupakan bahasa compiler.
+
+**Cara instalasi Python**
+
+_Linux:_
+Pada linux biasanya hampir setiap distro menyediakan python2 dan python3, sebelum menginstall sebaiknya diperiksa dahulu apakah python sudah terinstall atau belum dengan membuka terminal dan ketikan:
+
+python2 --version
+python3 --version
+
+_Windows:_
