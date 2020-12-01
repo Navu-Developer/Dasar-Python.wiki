@@ -49,3 +49,33 @@ Setelah python terinstall pada windows pastikan dengan mencobanya di terminal CM
 **_MacOS:_**
 
 Anda bisa mendownload python [disini](https://www.python.org/) dan pilih versi terbaru python yang tersedia untuk MacOS, setelah terdownload klik kanan lalu open file installer pilih saja continue samapai installer meminta untuk memasukan password laptop dan installasi akan dilakukan sampai ada tulisan _Instalasi telah berhasil_
+
+**Cara instalasi Visual Studio Code**
+
+**_Windows:_**
+
+Pertama masuk ke situs resmi Visual Studio Code (VS Code) [disini](https://code.visualstudio.com/Download) sesuaikan installer sesuai system pada komputer, setelah file tersebut terdownload klik kanan > Run As Administrator > Pilih directory penginstalan > Install dan tunggu sampai selesai
+
+**_Linux:_**
+
+Langsung saja buka terminal dan eksekusi code dibawah:
+
+_Penginstallan dengan official repository APT_
+
+sudo apt update
+
+sudo apt install curl gpg software-properties-common apt-transport-https
+
+_Import GPG key Microsoft ke Linux:_
+
+curl -sSL https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
+
+_Tambahkan APT repository VS Code ke linux_
+
+echo "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main" | sudo tee /etc/apt/sources.list.d/vscode.list
+
+_setelah semua selesai tinggal instal vscode ke linux:_
+
+sudo apt update
+
+sudo apt install code
