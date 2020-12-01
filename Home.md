@@ -22,7 +22,7 @@ Untuk penulisan Python merupakan bahasa interpreted dimana bahasa pemrograman di
 
 **Cara instalasi Python**
 
-_Linux:_
+**_Linux:_**
 
 Pada linux biasanya hampir setiap distro menyediakan python2 dan python3, sebelum menginstall sebaiknya diperiksa dahulu apakah python sudah terinstall atau belum dengan membuka terminal dan ketikan:
 
@@ -40,12 +40,12 @@ Tunggu sampai proses installasi selesai dan kembali cek apakah python sudah bena
 
 python3 --version atau python --version atau python2 --version
 
-_Windows:_
+**_Windows:_**
 
 Pada windows bisa menginstall Python dari Microsoft Store dan setelah mendownload Python tersebut eksekusi file dan lakukan instalasi dengan ketentuan rekomendasi **Pengguna (For All Users)** setelah itu **Add Python 3.7 to PATH** agar syntax python dapat dikenali oleh Windows lalu klik Install Now
 
 Setelah python terinstall pada windows pastikan dengan mencobanya di terminal CMD ataupun Shell dengan menggunakan "python" (tanpa tanda petik) dan mencoba menggunakan perintah print("python itu mudah")
 
-_MacOS:_
+**_MacOS:_**
 
 Anda bisa mendownload python [disini](https://www.python.org/) dan pilih versi terbaru python yang tersedia untuk MacOS, setelah terdownload klik kanan lalu open file installer pilih saja continue samapai installer meminta untuk memasukan password laptop dan installasi akan dilakukan sampai ada tulisan _Instalasi telah berhasil_
