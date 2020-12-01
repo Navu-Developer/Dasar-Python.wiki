@@ -1,4 +1,4 @@
-![](https://github.com/n0tavaliduser/python/blob/main/python1.png)
+![](https://github.com/n0tavaliduser/Images/blob/main/python1.png)
 
 **Apa itu bahasa pemrograman Python?**
 
