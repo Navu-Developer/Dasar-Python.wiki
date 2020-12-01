@@ -31,3 +31,5 @@ python2 --version
 python3 --version
 
 _Windows:_
+
+Pada windows bisa menginstall Python dari Microsoft Store dan setelah mendownload Python tersebut eksekusi file dan lakukan instalasi dengan ketentuan rekomendasi **Pengguna (For All Users)** setelah itu **Add Python 3.7 to PATH** agar syntax python dapat dikenali oleh Windows lalu klik Install Now
