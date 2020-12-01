@@ -62,9 +62,9 @@ Langsung saja buka terminal dan eksekusi code dibawah:
 
 _Penginstallan dengan official repository APT_
 
-sudo apt update
+* sudo apt update
 
-sudo apt install curl gpg software-properties-common apt-transport-https
+* sudo apt install curl gpg software-properties-common apt-transport-https
 
 _Import GPG key Microsoft ke Linux:_
 
