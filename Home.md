@@ -30,6 +30,22 @@ python2 --version
 
 python3 --version
 
+Jika belum terinstall maka anda bisa menginstall _development packages_ python pada linux lalu mengunjungi website resmi python [disini](https://www.python.org/) dan download file tar.gz, setelah file tersebut di download extract filenya dan masuk ke terminal:
+
+Arahkan terminal ke directory python yang baru saja di extract lalu:
+
+./configure
+
+Tunggu sampai proses installasi selesai dan kembali cek apakah python sudah benar-benar terinstall atau belum dengan
+
+python3 --version atau python --version atau python2 --version
+
 _Windows:_
 
 Pada windows bisa menginstall Python dari Microsoft Store dan setelah mendownload Python tersebut eksekusi file dan lakukan instalasi dengan ketentuan rekomendasi **Pengguna (For All Users)** setelah itu **Add Python 3.7 to PATH** agar syntax python dapat dikenali oleh Windows lalu klik Install Now
+
+Setelah python terinstall pada windows pastikan dengan mencobanya di terminal CMD ataupun Shell dengan menggunakan "python" (tanpa tanda petik) dan mencoba menggunakan perintah print("python itu mudah")
+
+_MacOS:_
+
+Anda bisa mendownload python [disini](https://www.python.org/) dan pilih versi terbaru python yang tersedia untuk MacOS, setelah terdownload klik kanan lalu open file installer pilih saja continue samapai installer meminta untuk memasukan password laptop dan installasi akan dilakukan sampai ada tulisan _Instalasi telah berhasil_
