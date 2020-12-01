@@ -68,14 +68,14 @@ _Penginstallan dengan official repository APT_
 
 _Import GPG key Microsoft ke Linux:_
 
-curl -sSL https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
+* curl -sSL https://packages.microsoft.com/keys/microsoft.asc | sudo apt-key add -
 
 _Tambahkan APT repository VS Code ke linux_
 
-echo "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main" | sudo tee /etc/apt/sources.list.d/vscode.list
+* echo "deb [arch=amd64] https://packages.microsoft.com/repos/vscode stable main" | sudo tee /etc/apt/sources.list.d/vscode.list
 
 _setelah semua selesai tinggal instal vscode ke linux:_
 
-sudo apt update
+* sudo apt update
 
-sudo apt install code
+* sudo apt install code
