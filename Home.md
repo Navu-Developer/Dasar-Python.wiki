@@ -1,6 +1,6 @@
 ![](https://github.com/n0tavaliduser/Images/blob/main/python1.png)
 
-###**Apa itu bahasa pemrograman Python?**
+**Apa itu bahasa pemrograman Python?**
 
 Bahasa pemrograman Python adalah bahasa yang dikembangkan oleh Guido Van Rossum pada tahun 1985 dan berbasis bahasa C, biasanya bahasa ini digunakan untuk membuat program GUI, program Mobile, Web Framework, IoT dan Program Hacking
 
